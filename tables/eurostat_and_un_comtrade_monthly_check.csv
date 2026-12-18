@@ -1,0 +1,6 @@
+result,country_months,un_comtrade_mln,eurostat_mln
+1. agree within 5%,64,180.358,180.262
+"2. UN Comtrade above threshold, Eurostat below",2,133.87,0.012
+"3. Eurostat above threshold, UN Comtrade below",3,0.936,1.7
+"4. both above threshold, more than 5% apart",13,109.758,23.677
+5. not published in UN Comtrade (coverage gap),20,0.0,52.991

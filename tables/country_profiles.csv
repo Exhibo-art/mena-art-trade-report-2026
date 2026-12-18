@@ -1,0 +1,9 @@
+country,highest_year,shipped_mln,median_year_mln,largest_record_status,largest_senders,largest_sender_by_heading,own_records_total_mln,own_records_from_largest_sender_mln,own_records_from_largest_sender_usd
+UAE,2025,833.6,251.1,receiver has not reported,"Hong Kong 256.6, Singapore 146.0, United States 116.5","9701 252.7, 9702 0.0, 9703 2.7, 9706 0.5",,,
+Türkiye,2025,103.3,43.4,large discrepancy,"Saudi Arabia 43.1, United States 14.9, United Kingdom 13.8","9701 42.9, 9702 0.0, 9703 0.1",36.1,0.0,31773.0
+Saudi Arabia,2022,69.0,36.6,large discrepancy,"United Kingdom 37.7, United States 19.3, UAE 2.9","9701 31.6, 9702 0.2, 9703 3.1, 9706 2.3",19.6,3.4,3433754.0
+Qatar,2022,725.8,51.6,large discrepancy,"Switzerland 637.7, United Kingdom 33.7, United States 28.5","9701 635.1, 9702 0.0, 9703 0.0, 9706 2.5",187.3,52.9,52868683.0
+Kuwait,2023,213.5,17.0,large discrepancy,"Saudi Arabia 204.5, UAE 3.1, United Kingdom 1.8","9701 0.0, 9703 204.5",4.5,0.0,16860.0
+Lebanon,2015,68.1,28.4,corroborated,"United States 20.4, United Kingdom 13.8, UAE 13.0","9701 16.4, 9702 0.1, 9703 3.7, 9706 0.1",16.4,2.2,2182618.0
+Egypt,2023,49.0,5.0,large discrepancy,"Saudi Arabia 44.8, United States 1.2, Spain 1.1","9701 0.1, 9702 29.8, 9703 14.9",1.2,0.0,655.0
+Morocco,2019,20.3,10.7,large discrepancy,"France 13.0, United Kingdom 4.4, Switzerland 1.9","9701 9.9, 9703 1.8, 9706 1.1",1.2,0.7,745980.0
